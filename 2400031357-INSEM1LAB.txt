@@ -1,0 +1,47 @@
+Microsoft Windows [Version 10.0.26100.6899]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git add index.html.txt
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git commit -m"intial comment of the project"
+[master (root-commit) e8001a4] intial comment of the project
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 index.html.txt
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git branch feature.login
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git checkout feature.login
+Switched to branch 'feature.login'
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git add app.js.txt
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git commit -m"changes done in app.js"
+[feature.login 728d59a] changes done in app.js
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 app.js.txt
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git checkout main
+error: pathspec 'main' did not match any file(s) known to git
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git branch main
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git add style.css.txt
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git commit -m"changes done in style.css"
+[feature.login 67fc643] changes done in style.css
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 style.css.txt
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git merge feature-login
+merge: feature-login - not something we can merge
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git diff
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git reset index.html.txt
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git tag v1.0
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git tag
+v1.0
+
+C:\Users\yaswa\Desktop\2400031357-insem1lab>git taggit tag
